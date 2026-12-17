@@ -12,3 +12,7 @@ updates:
       interval: "monthly"
       time: "01:00"
       timezone: "Asia/Tokyo"
+    ignore:
+      # Stay on the .NET 10 (LTS) line for runtime-aligned Microsoft packages.
+      - dependency-name: "System.Drawing.Common"
+        update-types: ["version-update:semver-major"]
